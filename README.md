@@ -1,0 +1,1 @@
+Simple homebrew that writes a save past the tutorial to the camera application, so that it can be skipped
